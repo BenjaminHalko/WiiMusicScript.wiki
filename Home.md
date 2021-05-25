@@ -1,1 +1,1 @@
-Welcome to the WiiMusicEditor wiki!
+# Welcome to the WiiMusicEditor wiki!
