@@ -5,6 +5,7 @@
 ## Credits:
 ### [Benjamin Halko](https://www.youtube.com/channel/UC8EOX8KAaesGhesOHzmcyzw)
 - Creator of WiiMusicEditor
+- Programmer
 - Wrote some of the Wiki
 ## Helpful People:
 ### [Checker Mii Out Channel](https://twitter.com/checkeredjester)
