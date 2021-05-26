@@ -1,10 +1,5 @@
 # Welcome to the WiiMusicEditor wiki!
-
-# About the WiiMusicEditor
 **The WiiMusicEditor is a program that is designed to make Wii Music modding simple!**
-
-# Setup Guide
-How to install/setup WiiMusicEditor and all it's dependencies.
 
 # Credits:
 **Thanks to everyone that helped make this program!**
