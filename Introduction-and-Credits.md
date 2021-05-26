@@ -1,12 +1,10 @@
 # Welcome to the WiiMusicEditor wiki!
-**The WiiMusicEditor is a program that is designed to make Wii Music modding simple!**
-
-## Created By:
+**You'll find Troubleshooting and Guides here.**
+## Credits:
 ### [Benjamin Halko](https://www.youtube.com/channel/UC8EOX8KAaesGhesOHzmcyzw)
 - Creator of WiiMusicEditor
 - Programmer
 - Wrote some of the Wiki
-## Helpful People:
 ### [Checker Mii Out Channel](https://twitter.com/checkeredjester)
 - Figured out how to remove songs
 - Figured out how to swap songs
