@@ -12,7 +12,7 @@
 - Figured out how to swap songs
 - Found the memory offsets for songs
 - Tested the program
-### Faster Humans
+### [Faster Humans](https://steamcommunity.com/id/FasterHumans/)
 - Tested the program
 - Wrote some of the Wiki
 - Created the 100% save file
