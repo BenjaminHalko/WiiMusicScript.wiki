@@ -25,7 +25,7 @@
 ### Rainbow Kappa
 - Tested the program
 ## External Programs Used:
-### [Wiimms](https://wiimm.de/)
+### [Wiimms](https://szs.wiimm.de/)
 - .iso/.wbfs Compiler/Extractor
 - Message.carc (text) conversion
 - Main.dol patching
