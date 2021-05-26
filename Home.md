@@ -1,10 +1,8 @@
 # Welcome to the WiiMusicEditor wiki!
 **WiiMusicEditor is a program that is designed to make Wii Music modding simple!**
-
-## Created By:
+## Credits:
 ### [Benjamin Halko](https://www.youtube.com/channel/UC8EOX8KAaesGhesOHzmcyzw)
 - Creator of WiiMusicEditor
-- Programmer
 - Wrote some of the Wiki
 ## Helpful People:
 ### [Checker Mii Out Channel](https://twitter.com/checkeredjester)
@@ -23,7 +21,7 @@
 ### Rainbow Kappa
 - Tested the program
 ## External Programs Used:
-### [Wiimms](https://szs.wiimm.de/)
+### [Wiimm's SZS Tools](https://szs.wiimm.de/)
 - .iso/.wbfs Compiler/Extractor
 - Message.carc (text) conversion
 - Main.dol patching
