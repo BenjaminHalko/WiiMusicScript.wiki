@@ -1,5 +1,5 @@
 # Welcome to the WiiMusicEditor wiki!
-![](https://user-images.githubusercontent.com/73490201/119916628-bf546980-bf19-11eb-910f-08c3e645928d.png)
+![](https://user-images.githubusercontent.com/73490201/119917911-4e628100-bf1c-11eb-9c8c-2b8727e2d916.png)
 **WiiMusicEditor is a program that is designed to make Wii Music modding simple!**
 
 **You'll find Troubleshooting and Guides here.**
