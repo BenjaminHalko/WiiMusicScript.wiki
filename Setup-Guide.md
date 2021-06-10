@@ -12,7 +12,7 @@
 1. Download the [WiiMusicEditor](https://github.com/BenjaminHalko/WiiMusicEditor/archive/refs/heads/main.zip).
 2. Unzip the editor and run the .bat file (Alternatively you can also type `python WiiMusicEditor.py` into the command line).
 3. The WiiMusicEditor will download all the dependencies it needs (This will take about 20 seconds depending on your internet connection).
-4. You will then be asked to input a file path of your Wii Music disk. The files can be in folder form or in .iso/.wbfs form. Please note if it is in file form then WiiMusicEditor will automatically decompress and create a folder for the files.
+4. You will then be asked to input a file path of your Wii Music disk. (Currently on the US version is supported) The files can be in folder form or in .iso/.wbfs form. Please note if it is in file form then WiiMusicEditor will automatically decompress and create a folder for the files.
 5. If the Wii Music rom you provided the editor was pre modified then the editor will ask you to provide a non modified rom of Wii Music.
 6. (Optional) If you want the convenience of running Wii Music directly from the editor, then you can provide a path to the Dolphin Emulator.
 ## After Setup
