@@ -5,8 +5,10 @@
 
 **You'll find Troubleshooting and Guides here.**
 
-# Just Starting? Use the Setup Guide:
+# Just Starting? Use the Setup Guide or Setup Video:
 https://github.com/BenjaminHalko/WiiMusicEditor/wiki/Setup-Guide
+
+https://youtu.be/EBz9VtBXqEo
 
 ## Credits:
 ### [Benjamin Halko](https://www.youtube.com/channel/UC8EOX8KAaesGhesOHzmcyzw)
